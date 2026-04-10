@@ -1,0 +1,32 @@
+{
+  "name": "Jane Doe",
+  "headline": "Senior Software Engineer at Example Corp",
+  "bio": "Backend engineer working on distributed systems and data pipelines.",
+  "has_profile_picture": true,
+  "location": "San Francisco, CA",
+  "skills_listed": [
+    "Python",
+    "PostgreSQL",
+    "Kafka",
+    "Docker",
+    "Kubernetes",
+    "FastAPI"
+  ],
+  "roles": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Example Corp",
+      "start": "2022-03",
+      "end": "present",
+      "description": "Leads the ingestion service. Uses Python, Kafka, and Postgres."
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Startup Inc",
+      "start": "2019-06",
+      "end": "2022-02",
+      "description": "Built REST APIs in Python/FastAPI and CI pipelines."
+    }
+  ],
+  "total_years_experience": 5
+}
